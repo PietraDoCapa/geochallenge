@@ -4,8 +4,8 @@ spring:
 
   datasource:
     url: jdbc:mysql://localhost:3306/geochallenge
-    username: root
-    password: pl1825PL@!
+    username: raiz
+    password: password
 
   jpa:
     hibernate:
